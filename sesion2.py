@@ -1,3 +1,4 @@
+MENSAJE = "Versión desde master"
 # Archivo con la clase Finca y Parcela básico en POO
 class Finca:
     def __init__(self, nombre, ubicacion, area_finca, propietario):
