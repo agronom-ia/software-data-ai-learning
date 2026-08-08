@@ -1,3 +1,4 @@
+# Archivo de prueba para la clase Parcela
 import pytest
 from sesion2 import Parcela
 

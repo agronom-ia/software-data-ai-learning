@@ -1,3 +1,4 @@
+# Archivo con la clase Finca y Parcela básico en POO
 class Finca:
     def __init__(self, nombre, ubicacion, area_finca, propietario):
         if (isinstance(nombre, str) and 
@@ -56,7 +57,7 @@ class Parcela:
                 else:
                     raise ValueError("El área de la parcela debe ser un número positivo")
             else:
-                raise TypeError("El área de la parcela debe ser un número positivo")
+                raise TypeError("El área de la parcela debe ser un número")
         else:
             raise ValueError("Valores inválidos para la parcela")
 
